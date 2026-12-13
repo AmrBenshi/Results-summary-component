@@ -1,30 +1,37 @@
-# Frontend Mentor - Results summary component solution
+# Results Summary Component
 
-This is a solution to the [Results summary component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/results-summary-component-CE_K6s0maV). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+A mobile-first results summary UI implemented as a Frontend Mentor challenge.
 
-### Links
+## Features
 
-- Solution URL: [Add solution URL here](https://github.com/AmrBenshi/Results-summary-component)
-- Live Site URL: [Add live site URL here](https://amrbenshi.github.io/Results-summary-component/)
+- Responsive results summary layout
+- CSS custom properties and Flexbox
+- Static component implementation
 
-## My process
+## Tech Stack
 
-### Built with
+HTML5 · CSS3
 
-- CSS custom properties
-- Flexbox
-- Mobile-first workflow
+## Getting Started
 
-### What I learned
+```bash
+git clone https://github.com/AmrBenshi/Results-summary-component.git
+cd Results-summary-component
 
-I practice flix very well in this project
+```
 
-### Useful resources
+Open `index.html` in a browser or serve the directory with a local static web server.
 
-- [Flex](https://www.w3schools.com/css/css3_flexbox.asp) - This helped me to align the items and to make it responive.
+## Links and credits
 
-## Author
+[Live demo](https://amrbenshi.github.io/Results-summary-component/) · [Frontend Mentor challenge](https://www.frontendmentor.io/challenges/results-summary-component-CE_K6s0maV) · [Frontend Mentor profile](https://www.frontendmentor.io/profile/AmrBenshi)
 
-- Frontend Mentor - [@Amr S.Benshi](https://www.frontendmentor.io/profile/AmrBenshi)
-- GitHub - [@AmrBenshi](https://github.com/AmrBenshi)
+The challenge design and supplied assets belong to their respective owners.
+
+## Project Status
+
+A frontend practice component, not a data-processing application. Setup and runtime compatibility should be verified locally.
+
+## Developer Portfolio
+
+Amr Benshi — [GitHub](https://github.com/AmrBenshi) · [Portfolio](https://amr-benshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrbenshi)
